@@ -30,8 +30,8 @@ pip install -r requirements.txt
 
 ## Como usar?
 1. Crie um arquivo **_links.txt_** e coloque as URLs que deseja baixar
-2. Se você não alterar o nome da pasta destino, dentro do código, as músicas serão baixadas na pasta */musicas* 
-3. bastar chamar o script **main.py** com o python 
+2. Se você não alterar o nome da pasta destino, dentro do script, as músicas serão baixadas na pasta */musicas* 
+3. Basta chamar o script **main.py** com o python 
     ```bash
     python main.py
     ``` 
